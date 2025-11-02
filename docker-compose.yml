@@ -1,0 +1,20 @@
+services:
+  server:
+    build:
+      context: ./server
+    container_name: todo-backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./server/.env
+    restart: always
+
+  client:
+    build:
+      context: ./client
+    container_name: todo-frontend
+    ports:
+      - "3000:80"
+    restart: always
+    depends_on:
+      - server

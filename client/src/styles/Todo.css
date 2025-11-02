@@ -1,0 +1,26 @@
+body {
+  background: #fce9c7;
+  font-family: Poppins, sans-serif;
+}
+
+button {
+  background: #e48c6d;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  margin: 8px;
+  color: white;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #f2b29b;
+  border-radius: 8px;
+}
+
+.logo {
+  width: 90px;
+  position: fixed;
+  top: 10px;
+  left: 10px;
+}
